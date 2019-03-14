@@ -13,7 +13,7 @@
     <td></td>
     <td rowspan="5"><br>- contact hubsoft developer<br>- contact hub owner</td>
     <td></td>
-    <td rowspan="5">[~pinger #66~](https://github.com/direct-connect/go-dcpp/issues/66)</td>
+    <td rowspan="5">[pinger #66](https://github.com/direct-connect/go-dcpp/issues/66)</td>
   </tr>
   <tr>
     <td>dchub://profi-hub.odysejahub.com:1047</td>
