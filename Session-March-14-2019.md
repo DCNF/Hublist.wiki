@@ -15,7 +15,7 @@
 	<tr>
 		<td rowspan=46 height="785" align="center" valign=middle><font face="Times New Roman">INVALID PATH USER COMMAND</font></td>
 		<td align="left"><font face="Times New Roman">dchub://oerhollands.hopto.org:666</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">Aquila</font></td>
 		<td rowspan=46 align="center" valign=middle><font face="Times New Roman">- contact hubsoft developer<br>- contact hub owner</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		<td rowspan=46 align="center" valign=middle><font face="Times New Roman"><a href="https://github.com/direct-connect/go-dcpp/issues/66">pinger #66</a></font></td>
@@ -27,102 +27,102 @@
 		</tr>
 	<tr>
 		<td align="left"><font face="Times New Roman">dchub://dc.udp.ro:411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8d-RC2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Times New Roman">dchub://dchub.okdc.ru:411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Times New Roman">dchub://dc.agropeople.ru:411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://china.volksfusion.net:2424</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://ritornoalfuturo.volksfusion.net:7777</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://bubu.volksfusion.net:4250</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://wake-up.volksfusion.net:4127</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://mb.volksfusion.net:4057</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://nevermind.volksfusion.net:4120</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://paradiso.volksfusion.net:4040</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://legoland.volksfusion.net:1411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://bosco.volksfusion.net:6969</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://black.volksfusion.net:4949</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://nautilus.volksfusion.net:2010</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://balkanika.volksfusion.net:5555</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://imperium1.pl:1234</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8d-RC2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://web.aqproject.ru:411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://volks.volksfusion.net:416</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://word2-hub.no-ip.org:2121</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://zenevar.bucihost.net:6688</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
