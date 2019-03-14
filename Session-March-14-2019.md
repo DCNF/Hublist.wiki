@@ -127,27 +127,27 @@
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://hubertus.dyndns.hu:3432</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://dc.rushub.org:411</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">RusHub</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://magyarok-hubja.dyndns.hu:1848</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://piggelin.myftp.org:7643</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">ABC1,23DEFDEF</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
 		<td align="left"><font face="Liberation Serif">dchub://gladiatorhub.no-ip.hu:5030</font></td>
-		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif">VerliHub (0.9.8e-r2)</font></td>
 		<td align="left"><font face="Liberation Serif"><br></font></td>
 		</tr>
 	<tr>
