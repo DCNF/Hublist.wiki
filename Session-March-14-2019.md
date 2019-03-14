@@ -3,8 +3,7 @@
 	<colgroup width="239"></colgroup>
 	<colgroup width="138"></colgroup>
 	<colgroup width="277"></colgroup>
-	<colgroup width="110"></colgroup>
-	<colgroup width="85"></colgroup>
+	<colgroup span="2" width="85"></colgroup>
 	<tr>
 		<td height="17" align="center"><b><font face="Times New Roman">Error</font></b></td>
 		<td align="center"><b><font face="Times New Roman">Hubs concerned</font></b></td>
@@ -363,6 +362,51 @@
 	<tr>
 		<td align="left">dchub://dc.dchub.net:411</td>
 		<td align="left"><br></td>
+		<td align="left"><br></td>
+	</tr>
+	<tr>
+		<td height="32" align="left">HUB ACCESS RULES:</td>
+		<td align="center" valign=middle>dchub://hub.verlihub.net:7777</td>
+		<td align="left"><br></td>
+		<td align="center" valign=middle><font face="Times New Roman">- contact hubsoft developer<br>- contact hub owner</font></td>
+		<td align="left">Have contacted hubsoft developer</td>
+		<td align="center" valign=middle><a href="https://github.com/Verlihub/verlihub/issues/174">Verlihub #174</a></td>
+	</tr>
+	<tr>
+		<td height="17" align="left">YOUR SLOT RATIO IS CURRENTLY TOO LOW</td>
+		<td align="left">Dchub://93.31.234.212:1089</td>
+		<td align="left"><br></td>
+		<td align="left">Put 6 slots and 2 hubs</td>
+		<td align="left"><br></td>
+		<td align="left"><br></td>
+	</tr>
+	<tr>
+		<td rowspan=2 height="34" align="center" valign=middle>PROSZE O DODANIE DO NICKA JEDNEGO Z NASTEPUJACYCH PREFIKSOW</td>
+		<td align="left">dchub://czat.silesialan.pl:411</td>
+		<td align="left"><br></td>
+		<td rowspan=2 align="center" valign=middle>?</td>
+		<td rowspan=2 align="center" valign=middle>Nothing planned</td>
+		<td align="left"><br></td>
+	</tr>
+	<tr>
+		<td align="left">dchub://czat.silesialan.hostpl.eu:411</td>
+		<td align="left"><br></td>
+		<td align="left"><br></td>
+	</tr>
+	<tr>
+		<td height="17" align="left">PLEASE USE ONE OF FOLLOWING NICK PREFIXES</td>
+		<td align="left">dchub://ophub.club-fantasy-hub.ro:69</td>
+		<td align="left"><br></td>
+		<td align="center" valign=middle>?</td>
+		<td align="left">Nothing planned</td>
+		<td align="left"><br></td>
+	</tr>
+	<tr>
+		<td height="17" align="left">YOUR NICKNAME CONTAINS FORBIDDEN CHARACTERS</td>
+		<td align="left">dchub://metalisland.ddns.net:412</td>
+		<td align="left"><br></td>
+		<td align="center" valign=middle>?</td>
+		<td align="left">Nothing planned</td>
 		<td align="left"><br></td>
 	</tr>
 </table>
