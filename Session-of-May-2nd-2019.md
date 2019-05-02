@@ -1,5 +1,3 @@
-# Error
-
 ## Encoding
 
 Unknown encoding: 1252  
