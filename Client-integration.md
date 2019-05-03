@@ -1,0 +1,5 @@
+ - [ ] EiskaltDC++ // asked: https://github.com/eiskaltdcpp/eiskaltdcpp/issues/405
+ - [ ] AirDC++
+ - [ ] DC++
+ - [ ] ApexDC++
+ - [ ] FlylinkDC++
