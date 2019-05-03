@@ -21,6 +21,12 @@ We though that it's a value returned by hub, so asking to Dexo if it's right ( h
  - dchub://piggelin.myftp.org:7643
  - dchub://hsblostsouls.no-ip.com:8643
 
+Related to: https://github.com/direct-connect/go-dcpp/issues/91
+
+## Данный хаб доступен лишь при использовании официального клиента Lama
+
+**LOL**
+
 ## Extra
 
 Asking for showing Encoding value when selecting hub from hublist: https://bugs.launchpad.net/airdcpp/+bug/1827504 and https://github.com/eiskaltdcpp/eiskaltdcpp/issues/404  
