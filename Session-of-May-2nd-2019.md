@@ -17,3 +17,5 @@ Related to: https://github.com/DCNF/Hublist/issues/8 for CP1257 (Baltic) and hub
 
 Asking for showing Encoding value when selecting hub from hublist: https://bugs.launchpad.net/airdcpp/+bug/1827504 and https://github.com/eiskaltdcpp/eiskaltdcpp/issues/404  
 I ask too for implementation at hublist.eu via mail neolo
+
+Reporting bad xml formatting of hublista.hu via mail netkert.hu
