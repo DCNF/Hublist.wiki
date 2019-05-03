@@ -12,7 +12,8 @@ Unknown encoding: MANELGT@YAHOO.CO.UK
 Unknown encoding: MUSICPARADISE@LIBERO.IT  
 
 Related to: https://github.com/DCNF/Hublist/issues/8 for CP1257 (Baltic) and hub error from hublist reported to Rolex ( https://privatebin.net/?9085e5d0b14a9518#xRp92VPxC6Y9VYlXnHQ+0eodN/rC9AWqzULmP7fIMI8= )  
-We though that it's a value returned by hub, so asking to Dexo if it's right ( https://privatebin.net/?629b363cf0be5860#KgqSap/PbBapWzNDAyuC9JOGp9p34psRBqnewXFHBYA= )
+We though that it's a value returned by hub, so asking to Dexo if it's right ( https://privatebin.net/?629b363cf0be5860#KgqSap/PbBapWzNDAyuC9JOGp9p34psRBqnewXFHBYA= )  
+On my side, with dcping, only the 2nd of the 9 here can have a correct encoding: https://privatebin.net/?d0c980bf219be14e#gmma1SqzqgrPdN8ER+LVsyRdrF0JQDeWrN22Mhko6/s=
 
 ## Invalid path user command
 
