@@ -1,5 +1,5 @@
- - [ ] **EiskaltDC++** // asked: https://github.com/eiskaltdcpp/eiskaltdcpp/issues/405
+ - [X] **EiskaltDC++** // done in [this commit](https://github.com/eiskaltdcpp/eiskaltdcpp/commit/2b38b58eed1547f1a6769d8c7c3a7039dda54c39)
  - [ ] **AirDC++** // asked: https://github.com/airdcpp/airgit/issues/42
- - [ ] **DC++**
+ - [ ] **DC++** // asked only by PM to poy / cologic
  - [ ] **ApexDC++**
  - [ ] **FlylinkDC++**
