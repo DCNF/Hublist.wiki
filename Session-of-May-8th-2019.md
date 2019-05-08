@@ -1,16 +1,16 @@
 ## Unknown encoding
 
-Unknown encoding: 1252
-Unknown encoding: = CP1250
-Unknown encoding: NOEMAIL@NO.ZERO
-Unknown encoding: 1252
-Unknown encoding: COSTIDJ.CM@GMAIL.COM
-Unknown encoding: NOEMAIL@NO.ZERO
-Unknown encoding: NO@MAIL.YET
-Unknown encoding: MUSICPARADISE@LIBERO.IT
-Unknown encoding: MANELGT@YAHOO.CO.UK
-Unknown encoding: UTF8
-Unknown scheme: http http://hublist.eu
+Unknown encoding: 1252  
+Unknown encoding: = CP1250  
+Unknown encoding: NOEMAIL@NO.ZERO  
+Unknown encoding: 1252    
+Unknown encoding: COSTIDJ.CM@GMAIL.COM  
+Unknown encoding: NOEMAIL@NO.ZERO  
+Unknown encoding: NO@MAIL.YET  
+Unknown encoding: MUSICPARADISE@LIBERO.IT  
+Unknown encoding: MANELGT@YAHOO.CO.UK  
+Unknown encoding: UTF8  
+Unknown scheme: http http://hublist.eu  
 
 TODO: after receiving response from implementation of hublist.eu for encoding, I should report to them that: https://github.com/eiskaltdcpp/eiskaltdcpp/issues/405#issuecomment-490272705 and http scheme in his hublist xml
 
