@@ -1,4 +1,4 @@
-## Unknown encoding
+## Unknown encoding / scheme
 
 Unknown encoding: 1252  
 Unknown encoding: = CP1250  
