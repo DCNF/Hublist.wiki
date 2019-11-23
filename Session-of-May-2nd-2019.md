@@ -31,7 +31,9 @@ Related to: https://github.com/direct-connect/go-dcpp/issues/91
 ## Extra
 
 Asking for showing Encoding value when selecting hub from hublist: https://bugs.launchpad.net/airdcpp/+bug/1827504 and https://github.com/eiskaltdcpp/eiskaltdcpp/issues/404  
+
 I ask too for implementation at hublist.eu via mail neolo  
+
 https://gitlab.com/dcnf/hublist/merge_requests/1/ Asking for officially support from DCNF
 
 Reporting bad xml formatting of hublista.hu via mail netkert.hu
