@@ -45,11 +45,11 @@ dchub://dc.kcahdep.online:411
 
 ## nmdc: chat message, got command
 
-dchub://babylon.aab21pro.org:411
-dchub://chez-loloo.ddns.net:4861
-dchub://chez-loloo.ddns.net:2627
-dchub://babylon.aab21pro.org:7777
-dchub://ptokax-alpha.czdc.org:6891
+dchub://babylon.aab21pro.org:411  
+dchub://chez-loloo.ddns.net:4861  
+dchub://chez-loloo.ddns.net:2627  
+dchub://babylon.aab21pro.org:7777  
+dchub://ptokax-alpha.czdc.org:6891  
 
 ## connection closed: Ошибка подключени
 
