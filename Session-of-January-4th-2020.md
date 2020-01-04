@@ -24,6 +24,8 @@ Unknown encoding: MANELGT@YAHOO.CO.UK dchub://200gb.zapto.org:5012
 "6><go-dcpp V:0.20.1"  
 dchub://tortura-abuser.eu:66
 
+Reported on Verlihub github: https://github.com/Verlihub/verlihub/issues/179
+
 ## connection closed: Your nickname contains forbidden characters
 
 2020/01/04 20:05:12 connection closed: Your nickname contains forbidden characters: 4  
