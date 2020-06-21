@@ -1,5 +1,5 @@
  - [X] **EiskaltDC++** // done in [this commit](https://github.com/eiskaltdcpp/eiskaltdcpp/commit/2b38b58eed1547f1a6769d8c7c3a7039dda54c39)
  - [ ] **AirDC++** // asked: ~~https://github.com/airdcpp/airgit/issues/42~~ https://bugs.launchpad.net/airdcpp/+bug/1829064
- - [ ] **DC++** // asked ~~only by PM to poy / cologic~~ (eMTee) officially here https://bugs.launchpad.net/dcplusplus/+bug/1829064
+ - [X] **DC++** // done in [this commit](https://sourceforge.net/p/dcplusplus/code/ci/a349ea037cb22ac0befbd7a84b94e0702d4ae7e3/)
  - [ ] **ApexDC++** // asked here https://bugs.launchpad.net/apexdc/+bug/1829064
  - [ ] **FlylinkDC++**
